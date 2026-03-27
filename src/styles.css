@@ -1,0 +1,116 @@
+@import "tailwindcss" source("../");
+
+:root {
+  --daara-primary: #0099CC;
+  --daara-secondary: #29B6E8;
+  --daara-light: #56CCF2;
+  --daara-dark: #006B8F;
+  --daara-bg: #F0F9FF;
+}
+
+body {
+  @apply m-0;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #FAFCFF;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.daara-gradient {
+  background: linear-gradient(135deg, #0099CC 0%, #29B6E8 50%, #56CCF2 100%);
+}
+
+.daara-gradient-text {
+  background: linear-gradient(135deg, #0099CC, #29B6E8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.daara-card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(0, 153, 204, 0.08);
+  border: 1px solid rgba(0, 153, 204, 0.12);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.daara-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(0, 153, 204, 0.18);
+}
+
+.daara-btn-primary {
+  background: linear-gradient(135deg, #0099CC, #29B6E8);
+  color: white;
+  border: none;
+  border-radius: 0.625rem;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.daara-btn-primary:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.daara-btn-outline {
+  background: transparent;
+  color: #0099CC;
+  border: 2px solid #0099CC;
+  border-radius: 0.625rem;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.daara-btn-outline:hover {
+  background: #0099CC;
+  color: white;
+}
+
+.chat-bubble-teacher {
+  background: linear-gradient(135deg, #0099CC, #29B6E8);
+  color: white;
+  border-radius: 1rem 1rem 1rem 0.25rem;
+}
+
+.chat-bubble-student {
+  background: #F0F9FF;
+  color: #1a2e3b;
+  border: 1px solid #BAE6FD;
+  border-radius: 1rem 1rem 0.25rem 1rem;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 153, 204, 0.12);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
